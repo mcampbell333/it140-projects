@@ -7,25 +7,24 @@
 
 **Theme:**
 
-TODO: Name and briefly describe your game's theme.
+Name: "Knowledge is power" simple puzzle game where everything you need can be found in the books of each room
 
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+the setting is a library and the the player is trying to navigate a haunted non fiction section, the player must select the correct book to move to the next room or they are cycled back to the middle of the non-fiction section. the villain is the librarian which who curse the non fiction section. and the only way to break the curse is the bring her the book she needs most. 
 
 ## Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+1. instructionals: Start room
+2. History and biography: Room
+3. science and nature: Room
+4. business and economics: Room
+5. True crimes: Room
+6. Essay & journalism: Room
+7. self help & personal growth: Room
+8. Library desk: Villain room
 
 Add more rooms if your design needs them.
 
@@ -34,19 +33,20 @@ Add more rooms if your design needs them.
 With the minimum eight-room design, Project One requires at least six items.
 Every room except the start room and villain room must contain one item.
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+1. Book "basics of the Dewey decimal system" : Item
+2. Book "the Witches: Salem 1692" : Item
+3. Book " a Brief History of time" : Item
+4. Book " start with Why" : Item
+5. Book " Catch the Devil" : Item
+6. News Article "Local Printer repair man missing : last seen at the Library" : Item
+7. Book "printer repairs for dummies" : Item
 
 If you add rooms beyond the minimum, add an item for every additional room
 except the start room and villain room.
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+Old bookish Woman with a withered looking body and fiery red eys: Identify and briefly describe the villain.
 
 ## Storyboard and Map Check
 
